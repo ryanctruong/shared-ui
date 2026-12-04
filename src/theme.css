@@ -1,0 +1,12 @@
+@import "@fontsource-variable/work-sans";
+
+@theme {
+    --font-work-sans: "Work Sans Variable", sans-serif;
+
+    --color-foam-green: #9DBEB7;
+    --color-forest-green: #36796F;
+    --color-red: #E8412C;
+    --color-dark-red: #A92E20;
+    --color-pale-cream: #F7F5EF;
+    --color-pale-sage: #EEF0E9;
+}

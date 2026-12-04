@@ -3,6 +3,16 @@ name: Publish npm package
 on:
   push:
     branches: [main]
+    # Only package sources and build/publish configuration trigger a release.
+    paths:
+      - 'src/**'
+      - 'scripts/**'
+      - 'package.json'
+      - 'package-lock.json'
+      - 'tsconfig*.json'
+      - '.nvmrc'
+      - '.npmrc'
+      - '.github/workflows/publish.yaml'
   workflow_dispatch:
 
 permissions:

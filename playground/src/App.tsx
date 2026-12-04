@@ -1,8 +1,13 @@
 import './index.css';
+import { Button } from "@ryanctruong/ui";
 
 const App = () => {
     return (
-        <h1 className="text-red-500 ">Hello World</h1>
+        <div className="min-h-screen flex flex-col gap-8 items-center justify-center">
+            <Button variant='primary' size="small" onClick={() =>  alert("Hello World!")} className="font-work-sans">
+                Hello World!
+            </Button>
+        </div>
     )
 };
 

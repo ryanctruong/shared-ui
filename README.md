@@ -22,9 +22,13 @@ Add these imports and the package source path to your global CSS:
 
 ## Use
 
-Import components exported by the package. For example, once a `Button`
-component is available:
+Import components exported by the package:
 
 ```tsx
 import { Button } from "@ryanctruong/ui";
 ```
+
+## Documentation
+
+- [Theme](https://github.com/ryanctruong/shared-ui/blob/main/docs/theme.md) — setup, colors, Work Sans, and theme overrides.
+- [Button](https://github.com/ryanctruong/shared-ui/blob/main/docs/button.md) — variants, sizes, props, and customization.
