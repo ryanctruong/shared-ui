@@ -1,5 +1,6 @@
 import './index.css';
 import { Button } from "@ryanctruong/ui";
+import { Link } from "@ryanctruong/ui";
 
 const App = () => {
     return (
@@ -7,6 +8,8 @@ const App = () => {
             <Button variant='primary' size="small" onClick={() =>  alert("Hello World!")} className="font-work-sans">
                 Hello World!
             </Button>
+
+            <Link href="https://www.google.com">Hello World</Link>
         </div>
     )
 };

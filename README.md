@@ -32,3 +32,4 @@ import { Button } from "@ryanctruong/ui";
 
 - [Theme](https://github.com/ryanctruong/shared-ui/blob/main/docs/theme.md) — setup, colors, Work Sans, and theme overrides.
 - [Button](https://github.com/ryanctruong/shared-ui/blob/main/docs/button.md) — variants, sizes, props, and customization.
+- [Link](https://github.com/ryanctruong/shared-ui/blob/main/docs/link.md) — variants, icon colors, props, and customization.
