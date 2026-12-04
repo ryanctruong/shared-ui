@@ -28,6 +28,7 @@ Import components exported by the package:
 import { Button } from "@ryanctruong/ui";
 ```
 
-## Component documentation
+## Documentation
 
+- [Theme](https://github.com/ryanctruong/shared-ui/blob/main/docs/theme.md) — setup, colors, Work Sans, and theme overrides.
 - [Button](https://github.com/ryanctruong/shared-ui/blob/main/docs/button.md) — variants, sizes, props, and customization.
