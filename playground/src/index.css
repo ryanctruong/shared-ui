@@ -1,1 +1,4 @@
 @import "tailwindcss";
+@import "@ryanctruong/ui/theme.css";
+
+@source "../node_modules/@ryanctruong/ui/dist";
