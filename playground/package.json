@@ -10,7 +10,7 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "@ryanctruong/ui": "file:../ryanctruong-ui-0.2.0.tgz",
+    "@ryanctruong/ui": "file:../ryanctruong-ui-0.3.0.tgz",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
   },
