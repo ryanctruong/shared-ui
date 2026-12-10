@@ -1,6 +1,11 @@
 import './index.css';
 import { Button } from "@ryanctruong/ui";
 import { Link } from "@ryanctruong/ui";
+import { NavLink } from "@ryanctruong/ui";
+
+import { Home } from "lucide-react";
+
+
 
 const App = () => {
     return (
@@ -10,6 +15,7 @@ const App = () => {
             </Button>
 
             <Link href="https://www.google.com">Hello World</Link>
+            <NavLink active={true} variant="secondary" lucideIcon={Home} label="Hello World" />
         </div>
     )
 };
