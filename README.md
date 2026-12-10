@@ -34,3 +34,4 @@ import { Button } from "@ryanctruong/ui";
 - [Button](https://github.com/ryanctruong/shared-ui/blob/main/docs/button.md) — variants, sizes, props, and customization.
 - [Link](https://github.com/ryanctruong/shared-ui/blob/main/docs/link.md) — variants, icon colors, props, and customization.
 - [NavLink](https://github.com/ryanctruong/shared-ui/blob/main/docs/nav-link.md) — navigation links, active-state indicator, variants, and props.
+- [Box](https://github.com/ryanctruong/shared-ui/blob/main/docs/box.md) — labeled containers, icon sizes and colors, props, and customization.
